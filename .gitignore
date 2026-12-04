@@ -1,0 +1,16 @@
+node_modules/
+build/
+install/
+log/
+logs/
+__pycache__/
+*.pyc
+.env
+*.bak
+*.bak2
+*.log
+*.bag
+*.db3
+*.mp4
+*.mkv
+.DS_Store
